@@ -98,4 +98,16 @@ def memory_subtract(self, value):
     Args:
         value: Value to subtract from memory
     """
-    self.memory -= value
+    self.memory -= valuegit add src/calculator/calculator.py
+git commit -m "feat: add memory_add and memory_subtract functions"
+
+# --- memory arithmetic ---
+def memory_add(self, value: float) -> float:
+    """Add value to memory and return the new memory value."""
+    self._memory += value
+    return self._memory
+
+def memory_subtract(self, value: float) -> float:
+    """Subtract value from memory and return the new memory value."""
+    self._memory -= value
+    return self._memory
