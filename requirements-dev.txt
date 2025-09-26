@@ -1,0 +1,8 @@
+# Include production dependencies
+-r requirements.txt
+
+# Development-only dependencies
+pytest>=8,<9
+pylint>=3,<4
+black>=24,<25  # Code formatter
+
