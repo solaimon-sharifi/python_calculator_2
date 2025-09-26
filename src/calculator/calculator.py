@@ -96,3 +96,40 @@ if __name__ == "__main__":
     parser.add_argument("b", type=float, help="Second number")
     args = parser.parse_args()
     print(calculate(args.a, args.b, args.op))
+
+# Add to imports in calculator.py
+from .scientific import square_root, power
+
+# Add these methods to the Calculator class
+def square_root(self, x):
+    """Calculate the square root of x."""
+    return square_root(x)
+
+def power(self, base, exponent):
+    """Calculate base raised to the power of exponent."""
+    return power(base, exponent)
+
+    # Add to imports in calculator.py
+from .scientific import square_root, power
+
+# Add these methods to the Calculator class
+def square_root(self, x):
+    """Calculate the square root of x."""
+    return square_root(x)
+
+def power(self, base, exponent):
+    """Calculate base raised to the power of exponent."""
+    return power(base, exponent)
+
+    class Calculator:
+    """Calculator class to perform arithmetic operations."""
+    
+    def __init__(self):
+        """Initialize calculator with memory set to 0 and empty display."""
+        self.memory = 0
+        self.display = "0"
+    
+    # Add this method
+    def update_display(self, value):
+        """Update the calculator display."""
+        self.display = str(value)
